@@ -59,6 +59,7 @@ För att ratten ska kunna kommunicera med datorn användes en Arduino Pro Micro 
 ---
 
 ## Gymnasiearbete
+
 |  |  |
 | :--- | :--- |
 | ![Framsida](docs/assets/blixtenfram.jpg) | ![Baksida](docs/assets/blixtenbak.jpg) |
