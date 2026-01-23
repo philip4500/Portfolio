@@ -34,7 +34,7 @@ Jag designade och konstruerade en egen simracing-ratt i Fusion då jag inte hitt
 
 | Framsida | Baksida |
 | :--- | :--- |
-| ![Framsida](docs/assets/rattfram.JPG) | ![Baksida](docs/assets/rattbak.JPG) |
+| ![Framsida](docs/assets/rattfram.jpg) | ![Baksida](docs/assets/rattbak.jpg) |
 
 Ratten designades utifrån den hårdvara och elektronik jag valt för att göra den kompatibel med min rattbas och PC. Då jag var begränsad av byggvolymen på min 3D-printer printades handtagen separat, vilket som en bonus också gör dem utbytbara inför eventuellt slitage.
 
