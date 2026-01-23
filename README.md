@@ -53,7 +53,7 @@ Visar flygplanets ving-struktur i CAD med kolfiberstav, servo och roder.
 ---
 
 ## Simracing ratt
-Jag designade och konstruerade en egen simracing-ratt i Fusion då jag inte hittade någon på marknaden som passade mina behov och min budget.
+Jag designade och konstruerade en egen simracing-ratt i Fusion då jag inte hittade någon på marknaden som passade mina behov och budget.
 
 | Framsida | Baksida |
 | :--- | :--- |
@@ -62,7 +62,6 @@ Jag designade och konstruerade en egen simracing-ratt i Fusion då jag inte hitt
 Ratten designades utifrån den hårdvara och elektronik jag valt för att göra den kompatibel med min rattbas och PC. Då jag var begränsad av byggvolymen på min 3D-printer printades handtagen separat, vilket som en bonus också gör dem utbytbara inför eventuellt slitage.
 
 För att ratten ska kunna kommunicera med datorn användes en Arduino Pro Micro tillsammans med totalt 12 knappar och 2 potentiometrar.
-
 |  |  |
 | :--- | :--- |
 | ![Framsida](docs/assets/ratt_el.JPG) | ![Baksida](docs/assets/rattblå.JPG) |
@@ -79,4 +78,6 @@ I mitt gymnasiearbete på Hitachi Gymnasiet fick jag i uppdrag att bygga en radi
 
 Då det endast var krav att stommen skulle vara i Lego, gjorde jag större del av bilen med 3D-printning. Detta gjorde att designmöjligheterna var betydligt större och jag kunde bland annat konstruera en fungerande växellåda. En helt egen kaross ritades och printades för att sedan monteras på chassit.
 
-<img src="docs/assets/printadbil.gif" width="300">
+| Bil i CAD utan motorer, batteri & arduino | Färdig printad kaross del |
+| :--- | :--- |
+| ![Framsida](docs/assets/Bil_Cad.png) | ![Baksida](docs/assets/printadbil.gif) |
