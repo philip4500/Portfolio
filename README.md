@@ -32,6 +32,9 @@ Konstruktionen förstärktes med en kolfiberstav som löper längs med vingbredd
 ## Simracing ratt
 Jag designade och konstruerade en egen simracing-ratt i Fusion då jag inte hittade någon på marknaden som passade mina behov och min budget.
 
+| :--- | :--- |
+| ![Flygklar](docs/assets/rattfram.JPG) | ![Printade delar](docs/assets/rattbak.JPG) |
+
 Ratten designades utifrån den hårdvara och elektronik jag valt för att göra den kompatibel med min rattbas och PC. Då jag var begränsad av byggvolymen på min 3D-printer printades handtagen separat, vilket som en bonus också gör dem utbytbara inför eventuellt slitage.
 
 För att ratten ska kunna kommunicera med datorn användes en Arduino Pro Micro tillsammans med totalt 12 knappar och 2 potentiometrar.
