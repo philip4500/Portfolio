@@ -1,47 +1,44 @@
 # Portfolio
 
-Jag är en civilingenjörsstudent inom maskinteknik på Linköpings universitet. Jag har ett stort teknikintresse och drivs av att förverkliga idéer med hjälp av CAD, 3D-printning och andra praktiska metoder.
+Jag är en civilingenjörsstudent inom maskinteknik på Linköpings universitet. Jag har ett stort teknikintresse och drivs av att förverkliga idéer med hjälp av CAD, 3D-printning och andra praktiska metoder. Nedan presenteras kort ett urval av mina egna projekt.
 
 ---
 
-## Projekt: Design 2
-Inför nästa bygge valde jag att gå över till ett propellerflygplan med en mer traditionell flygkropp. Fokus var att få till en stor vingyta för ökad lyftkraft och bättre kontroll vid lägre hastigheter.
+## RC-flygplan
+Januari 2025 påbörjades design av ett viggen inspirerat RC-flygplan vilket flög och havererade, detta inspirerade då Design 2 som byggdes under 2026.
 
-![Design 2 flygplan](placeholder-design2)
+### Viggen-design
+Flygplanet designades från grunden i CAD utifrån en 50 mm EDF-fläkt. För att hålla vikten så låg som möjligt 3D-printades konstruktionen i 12 delar med LW-PLA.
 
-* Konstruktionen förstärktes med en kolfiberstav som löper längs med vingbredden.
-* Planet är till största del printat i LW-PLA, men jag valde att använda PETG till rodren för att tåla mer belastning.
+Konstruktionen hade endast två roder som styrdes av servon placerade i vingarna via pushrods. Detta gjorde både bygget och pålitligheten mer komplicerad. Vid testflygningen kraschade planet kort efter start.
 
----
-
-## Projekt: RC-flygplan (Viggen-design)
-Januari 2025 påbörjades design av ett Viggen-inspirerat RC-flygplan. Flygplanet designades från grunden i CAD utifrån en 50 mm EDF-fläkt.
-
-![Viggen design](placeholder-viggen)
-
-* 3D-printades i 12 delar med LW-PLA.
-* Vid testflygningen kraschade planet kort efter start, vilket gav lärdomar som togs med direkt in i utvecklingen av Design 2.
+![Viggen-design flygplan](placeholder-viggen-bild)
 
 ---
 
-## Projekt: Simracing ratt
+## Design 2
+Efter lärdomarna från Viggen-designen valdes till nästa bygge ett propellerflygplan med en mer traditionell flygkropp. Fokus låg på att få till en stor vingyta för att öka lyftkraften och få bättre kontroll vid lägre hastigheter.
+
+Konstruktionen förstärktes med en kolfiberstav som löper längs med vingbredden. Planet är till största del printat i LW-PLA, men jag valde att använda PETG till rodren och de delar som behöver tåla mer värme och belastningar.
+
+![Design 2 flygplan](placeholder-design2-bild)
+
+---
+
+## Simracing ratt
 Jag designade och konstruerade en egen simracing-ratt i Fusion då jag inte hittade någon på marknaden som passade mina behov och min budget.
 
-![Simracing ratt](placeholder-ratt)
+Ratten designades utifrån den hårdvara och elektronik jag valt för att göra den kompatibel med min rattbas och PC. Då jag var begränsad av byggvolymen på min 3D-printer printades handtagen separat, vilket som en bonus också gör dem utbytbara inför eventuellt slitage.
 
-* För att kommunicera med datorn användes en Arduino Pro Micro tillsammans med totalt 12 knappar och 2 potentiometrar.
-* Handtagen printades separat p.g.a. begränsad byggvolym, vilket också gör dem utbytbara vid slitage.
+För att ratten ska kunna kommunicera med datorn användes en Arduino Pro Micro tillsammans med totalt 12 knappar och 2 potentiometrar.
+
+![Simracing ratt](placeholder-ratt-bild)
 
 ---
 
 ## Gymnasiearbete
-Uppdrag att bygga en radiostyrd bil med en stomme av Lego, som skulle styras med en Arduino.
+I mitt gymnasiearbete på Hitachi Gymnasiet fick jag i uppdrag att bygga en radiostyrd bil med en stomme av Lego, som skulle styras med en Arduino.
 
-![Blixten McQueen bil](placeholder-mcqueen)
+Då det endast var krav att stommen skulle vara i Lego, gjorde jag större del av bilen med 3D-printning. Detta gjorde att designmöjligheterna var betydligt större och jag kunde bland annat konstruera en fungerande växellåda. En helt egen kaross ritades och printades för att sedan monteras på chassit.
 
-* Större del av bilen gjordes med 3D-printning för att möjliggöra inbyggd växellåda och friare design.
-* En helt egen kaross ritades och printades för att sedan monteras på chassit.
-
----
-
-**Kontakt:** philip.tangerstad@gmail.com | 073-268 41 98
+![Gymnasiearbete bil](placeholder-gymnasie-bild)
