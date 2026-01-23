@@ -1,4 +1,20 @@
 title: Philip Tängerstad
-#logo: docs/assets/Screenshot 2026-01-23 173059-modified.png
+logo: docs/assets/Screenshot 2026-01-23 173059-modified.png
+description: >
+  Civilingenjörsstudent inom maskinteknik på Linköpings Universitet med fokus på teknisk design och produktutveckling.
+
+  ---
+
+  ### Kontaktuppgifter
+  * **E-post:** [Philip.tangerstad@gmail.com](mailto:Philip.tangerstad@gmail.com)
+  * **LinkedIn:** [Min LinkedIn-profil](HÄR_LÄGGER_DU_DIN_LÄNK)
+#  ###* **CV:** [Ladda ner mitt CV som PDF](CV Philip Tängerstad2026.pdf)
+
+  ---
+
+  ### Färdigheter & Kunskaper
+  * **CAD:** Inventor, Fusion, Creo 12
+  * **Programmering:** ADA, Python, PLC (AC500)
+  * **Övrigt:** 3D-printing, FluidSIM, Multisim, Excel
 
 theme: jekyll-theme-minimal
