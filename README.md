@@ -32,6 +32,7 @@ Konstruktionen förstärktes med en kolfiberstav som löper längs med vingbredd
 ## Simracing ratt
 Jag designade och konstruerade en egen simracing-ratt i Fusion då jag inte hittade någon på marknaden som passade mina behov och min budget.
 
+| Flygklar | Printade delar |
 | :--- | :--- |
 | ![Flygklar](docs/assets/rattfram.JPG) | ![Printade delar](docs/assets/rattbak.JPG) |
 
