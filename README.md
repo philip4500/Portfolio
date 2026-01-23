@@ -40,7 +40,7 @@ Planet hade endast två roder som styrdes av servon placerade i vingarna via pus
 
 ## Design 2
 
-<img src="docs/assets/SD1.JPG" width="300">
+<img src="docs/assets/SD1.JPG" width="420">
 
 Efter lärdomarna från Viggen-designen valdes till nästa bygge ett propellerflygplan med en mer traditionell flygkropp. Fokus låg på att få till en stor vingyta för att öka lyftkraften och få bättre kontroll vid lägre hastigheter.
 
