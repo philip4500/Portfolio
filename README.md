@@ -10,13 +10,13 @@ Januari 2025 påbörjades design av ett viggen inspirerat RC-flygplan vilket fl�
 ### Viggen-design
 Flygplanet designades från grunden i CAD utifrån en 50 mm EDF-fläkt. För att hålla vikten så låg som möjligt 3D-printades konstruktionen i 12 delar med LW-PLA.
 
-Konstruktionen hade endast två roder som styrdes av servon placerade i vingarna via pushrods. Detta gjorde både bygget och pålitligheten mer komplicerad. Vid testflygningen kraschade planet kort efter start.
-
 | Viggen-design | Kraschat flygplan |
 | :--- | :--- |
 | ![Viggen](docs/assets/IMG_4093.JPG) | ![Krasch](docs/assets/viggenprint.JPG) |
 
-<img src="docs/assets/IMG_4093.JPG" width="30">
+Konstruktionen hade endast två roder som styrdes av servon placerade i vingarna via pushrods. Detta gjorde både bygget och pålitligheten mer komplicerad. Vid testflygningen kraschade planet kort efter start.
+
+<img src="docs/assets/IMG_4093.JPG" width="200">
 
 ---
 
