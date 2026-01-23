@@ -16,6 +16,8 @@ Konstruktionen hade endast två roder som styrdes av servon placerade i vingarna
 | :--- | :--- |
 | ![Viggen](docs/assets/IMG_4093.JPG) | ![Krasch](docs/assets/viggenprint.JPG) |
 
+<img src="docs/assets/IMG_4093.JPG" width="30">
+
 ---
 
 ## Design 2
