@@ -1,39 +1,4 @@
 title: Philip Tängerstad
 logo: docs/assets/Screenshot 2026-01-23 173059-modified.png
-description: >
-  Civilingenjörsstudent inom maskinteknik på Linköpings universitet[cite: 2, 4].
-  Jag har ett stort teknikintresse och drivs av att förverkliga idéer med hjälp av CAD, 3D-printning och andra praktiska metoder[cite: 4].
-
-  ---
-
-  ### Projekt: Design 2
-  Inför nästa bygge valde jag att gå över till ett propellerflygplan med en mer traditionell flygkropp[cite: 20]. [cite_start]Fokus var att få till en stor vingyta för att öka lyftkraften och få bättre kontroll vid lägre hastigheter[cite: 21].
-  * Konstruktionen förstärktes med en kolfiberstav som löper längs med vingbredden[cite: 22].
-  * Planet är till största del printat i LW-PLA, men jag valde att använda PETG till rodren för att tåla mer belastning[cite: 23].
-
-  ---
-
-  ### Projekt: RC-flygplan (Viggen-design)
-  Januari 2025 påbörjades design av ett Viggen-inspirerat RC-flygplan[cite: 8]. [cite_start]Flygplanet designades från grunden i CAD utifrån en 50 mm EDF-fläkt[cite: 10].
-  * 3D-printades i 12 delar med LW-PLA[cite: 11].
-  * Vid testflygningen kraschade planet kort efter start, vilket gav lärdomar som togs med direkt in i utvecklingen av Design 2[cite: 15, 18].
-
-  ---
-
-  ### Projekt: Simracing ratt
-  Jag designade och konstruerade en egen simracing-ratt i Fusion då jag inte hittade någon på marknaden som passade mina behov och min budget[cite: 26].
-  * För att kommunicera med datorn användes en Arduino Pro Micro tillsammans med totalt 12 knappar och 2 potentiometrar[cite: 32].
-  * Handtagen printades separat p.g.a. begränsad byggvolym, vilket också gör dem utbytbara vid slitage[cite: 31].
-
-  ---
-
-  ### Projekt: Gymnasiearbete (Hitachi Gymnasiet)
-  Uppdrag att bygga en radiostyrd bil med en stomme av Lego, som skulle styras med en Arduino[cite: 36].
-  * Större del av bilen gjordes med 3D-printning för att möjliggöra inbyggd växellåda och friare design[cite: 37, 38].
-  * En helt egen kaross ritades och printades för att sedan monteras på chassit[cite: 39].
-
-  ---
-
-  **Kontakt:** philip.tangerstad@gmail.com | [cite_start]073-268 41 98 [cite: 3]
 
 theme: jekyll-theme-minimal
