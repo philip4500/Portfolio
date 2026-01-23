@@ -1,6 +1,5 @@
 title: Philip Tängerstad
 logo: docs/assets/Screenshot 2026-01-23 173059-modified.png
-description: >
-Civilingenjörsstudent inom maskinteknik
-  
+description: Civilingenjörsstudent inom maskinteknik
+#show_downloads: true
 theme: jekyll-theme-minimal
