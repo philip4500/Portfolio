@@ -25,7 +25,7 @@ Efter lärdomarna från Viggen-designen valdes till nästa bygge ett propellerfl
 
 Konstruktionen förstärktes med en kolfiberstav som löper längs med vingbredden. Planet är till största del printat i LW-PLA, men jag valde att använda PETG till rodren och de delar som behöver tåla mer värme och belastningar.
 
-![Design 2 flygplan](SD1.JPG)
+<img src="docs/assets/SD1.JPG" width="300">
 
 ---
 
