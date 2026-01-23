@@ -18,7 +18,7 @@ Jag är en civilingenjörsstudent inom maskinteknik på Linköpings universitet.
 ### Kontaktuppgifter
 * **E-post:** [Philip.tangerstad@gmail.com](mailto:Philip.tangerstad@gmail.com) 
 * **Telefon:** 073-268 41 98 
-* **LinkedIn:** [Min LinkedIn-profil](https://www.linkedin.com/in/philip-t%C3%A4ngerstad/) 
+* [LinkedIn-profil](https://www.linkedin.com/in/philip-t%C3%A4ngerstad/) 
  
 
 ---
@@ -26,25 +26,29 @@ Jag är en civilingenjörsstudent inom maskinteknik på Linköpings universitet.
 Januari 2025 påbörjades design av ett viggen inspirerat RC-flygplan vilket flög och havererade, detta inspirerade då Design 2 som byggdes under 2026.
 
 ### Viggen-design
-Flygplanet designades från grunden i CAD utifrån en 50 mm EDF-fläkt. För att hålla vikten så låg som möjligt 3D-printades konstruktionen i 12 delar med LW-PLA.
+Flygplanet designades från grunden i CAD utifrån en 50 mm EDF-fläkt. För att hålla vikten så låg som möjligt 3D-printades flygplanet i 12 delar med LW-PLA.
 
 | Flygklar | Printade delar |
 | :--- | :--- |
 | ![Flygklar](docs/assets/IMG_4093.JPG) | ![Printade delar](docs/assets/viggenprint.JPG) |
 
-Konstruktionen hade endast två roder som styrdes av servon placerade i vingarna via pushrods. Detta gjorde både bygget och pålitligheten mer komplicerad. Vid testflygningen kraschade planet kort efter start.
+Planet hade endast två roder som styrdes av servon placerade i vingarna via pushrods. Detta gjorde både bygget och pålitligheten mer komplicerad. Vid testflygningen kraschade planet kort efter start.
 
 <img src="docs/assets/viggenkrasch.JPG" width="300">
 
 ---
 
 ## Design 2
+
 <img src="docs/assets/SD1.JPG" width="300">
+
 Efter lärdomarna från Viggen-designen valdes till nästa bygge ett propellerflygplan med en mer traditionell flygkropp. Fokus låg på att få till en stor vingyta för att öka lyftkraften och få bättre kontroll vid lägre hastigheter.
 
 Konstruktionen förstärktes med en kolfiberstav som löper längs med vingbredden. Planet är till största del printat i LW-PLA, men jag valde att använda PETG till rodren och de delar som behöver tåla mer värme och belastningar.
 
 <img src="docs/assets/SD1_CAD.png" width="400">
+
+Visar flygplanets ving-struktur i CAD med kolfiberstav, servo och roder.
 
 ---
 
