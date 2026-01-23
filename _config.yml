@@ -1,52 +1,39 @@
-# Philip Tängerstad
-[cite_start]**Civilingenjörsstudent inom maskinteknik vid Linköpings universitet** [cite: 2, 4]
+title: Philip Tängerstad
+logo: docs/assets/Screenshot 2026-01-23 173059-modified.png
+description: >
+  Civilingenjörsstudent inom maskinteknik på Linköpings universitet[cite: 2, 4].
+  Jag har ett stort teknikintresse och drivs av att förverkliga idéer med hjälp av CAD, 3D-printning och andra praktiska metoder[cite: 4].
 
-[cite_start]Jag drivs av att förverkliga idéer med hjälp av CAD, 3D-printning och praktiska metoder[cite: 4]. [cite_start]Här är ett urval av mina projekt där jag tillämpat mina kunskaper inom konstruktion och elektronik[cite: 5].
+  ---
 
----
+  ### Projekt: Design 2
+  Inför nästa bygge valde jag att gå över till ett propellerflygplan med en mer traditionell flygkropp[cite: 20]. [cite_start]Fokus var att få till en stor vingyta för att öka lyftkraften och få bättre kontroll vid lägre hastigheter[cite: 21].
+  * Konstruktionen förstärktes med en kolfiberstav som löper längs med vingbredden[cite: 22].
+  * Planet är till största del printat i LW-PLA, men jag valde att använda PETG till rodren för att tåla mer belastning[cite: 23].
 
-## ✈️ RC-Flygplan: Design 2 & Viggen-projektet
-[cite_start]I januari 2025 påbörjade jag designen av ett Viggen-inspirerat flygplan[cite: 8]. [cite_start]Efter en krasch tog jag med mig lärdomarna in i utvecklingen av "Design 2" under 2026 för att skapa en mer stabil konstruktion[cite: 8, 18].
+  ---
 
-### Viggen-design
-* [cite_start]**CAD-konstruktion**: Designades från grunden utifrån en 50 mm EDF-fläkt[cite: 10].
-* [cite_start]**3D-printning**: Konstruktionen printades i 12 delar med LW-PLA för att minimera vikten[cite: 11].
-* [cite_start]**Analys**: Efter ett haveri bedömde jag att orsaken var en kombination av viktfördelning och en svårflugen design[cite: 16, 17].
+  ### Projekt: RC-flygplan (Viggen-design)
+  Januari 2025 påbörjades design av ett Viggen-inspirerat RC-flygplan[cite: 8]. [cite_start]Flygplanet designades från grunden i CAD utifrån en 50 mm EDF-fläkt[cite: 10].
+  * 3D-printades i 12 delar med LW-PLA[cite: 11].
+  * Vid testflygningen kraschade planet kort efter start, vilket gav lärdomar som togs med direkt in i utvecklingen av Design 2[cite: 15, 18].
 
-![Viggen Design](placeholder_viggen_bild.jpg)
+  ---
 
-### Design 2
-* [cite_start]**Stabilitet**: Övergick till propellerflygplan med traditionell flygkropp och större vingyta för bättre lyftkraft[cite: 20, 21].
-* [cite_start]**Materialval**: Använde LW-PLA för kroppen men PETG för roder och delar som kräver högre hållfasthet och värmetålighet[cite: 23].
-* [cite_start]**Förstärkning**: Integrerade en kolfiberstav längs med vingbredden för att hantera belastningen[cite: 22].
+  ### Projekt: Simracing ratt
+  Jag designade och konstruerade en egen simracing-ratt i Fusion då jag inte hittade någon på marknaden som passade mina behov och min budget[cite: 26].
+  * För att kommunicera med datorn användes en Arduino Pro Micro tillsammans med totalt 12 knappar och 2 potentiometrar[cite: 32].
+  * Handtagen printades separat p.g.a. begränsad byggvolym, vilket också gör dem utbytbara vid slitage[cite: 31].
 
-![Design 2 CAD](placeholder_design2_cad.jpg)
+  ---
 
----
+  ### Projekt: Gymnasiearbete (Hitachi Gymnasiet)
+  Uppdrag att bygga en radiostyrd bil med en stomme av Lego, som skulle styras med en Arduino[cite: 36].
+  * Större del av bilen gjordes med 3D-printning för att möjliggöra inbyggd växellåda och friare design[cite: 37, 38].
+  * En helt egen kaross ritades och printades för att sedan monteras på chassit[cite: 39].
 
-## 🏎️ Simracing-ratt
-[cite_start]Då jag inte hittade en produkt på marknaden som passade min budget och mina behov, designade jag en egen ratt i Fusion 360[cite: 26].
+  ---
 
-* [cite_start]**Elektronik**: Baserad på en **Arduino Pro Micro** med 12 knappar och 2 potentiometrar[cite: 32].
-* [cite_start]**Anpassning**: Designad specifikt för att vara kompatibel med min befintliga rattbas och PC[cite: 30].
-* [cite_start]**Produktion**: Handtagen printades separat för att passa 3D-printerns byggvolym, vilket även gör dem utbytbara vid slitage[cite: 31].
+  **Kontakt:** philip.tangerstad@gmail.com | [cite_start]073-268 41 98 [cite: 3]
 
-![Simracing Ratt](placeholder_ratt_bild.jpg)
-
----
-
-## 🤖 Radiostyrd Lego-bil (Gymnasiearbete)
-[cite_start]Mitt gymnasiearbete på Hitachi Gymnasiet gick ut på att bygga en radiostyrd bil med Arduino och en stomme av Lego[cite: 33, 36].
-
-* [cite_start]**Hybridkonstruktion**: Utöver Lego-stommen använde jag 3D-printning för att skapa större designfrihet[cite: 37].
-* [cite_start]**Mekanik**: Konstruerade en inbyggd växellåda mellan motorerna och hjulen[cite: 38].
-* [cite_start]**Kaross**: Ritade och printade en helt egen kaross (Blixten McQueen) som monterades på chassit[cite: 39].
-
-![RC Bil](placeholder_bil_bild.jpg)
-
----
-
-## Kontakt
-* [cite_start]**E-post**: [philip.tangerstad@gmail.com](mailto:philip.tangerstad@gmail.com) [cite: 3]
-* [cite_start]**Telefon**: 073-268 41 98 [cite: 3]
-* [cite_start]**Ort**: Linköping [cite: 4]
+theme: jekyll-theme-minimal
