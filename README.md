@@ -21,11 +21,12 @@ Konstruktionen hade endast två roder som styrdes av servon placerade i vingarna
 ---
 
 ## Design 2
+<img src="docs/assets/SD1.JPG" width="300">
 Efter lärdomarna från Viggen-designen valdes till nästa bygge ett propellerflygplan med en mer traditionell flygkropp. Fokus låg på att få till en stor vingyta för att öka lyftkraften och få bättre kontroll vid lägre hastigheter.
 
 Konstruktionen förstärktes med en kolfiberstav som löper längs med vingbredden. Planet är till största del printat i LW-PLA, men jag valde att använda PETG till rodren och de delar som behöver tåla mer värme och belastningar.
 
-<img src="docs/assets/SD1.JPG" width="300">
+<img src="docs/assets/SD1_CAD.png" width="500">
 
 ---
 
@@ -40,13 +41,19 @@ Ratten designades utifrån den hårdvara och elektronik jag valt för att göra 
 
 För att ratten ska kunna kommunicera med datorn användes en Arduino Pro Micro tillsammans med totalt 12 knappar och 2 potentiometrar.
 
-![Simracing ratt](placeholder-ratt-bild)
+|  |  |
+| :--- | :--- |
+| ![Framsida](docs/assets/ratt_el.JPG) | ![Baksida](docs/assets/rattblå.JPG) |
 
 ---
 
 ## Gymnasiearbete
+|  |  |
+| :--- | :--- |
+| ![Framsida](docs/assets/blixtenfram.jpg) | ![Baksida](docs/assets/blixtenbak.jpg) |
+
 I mitt gymnasiearbete på Hitachi Gymnasiet fick jag i uppdrag att bygga en radiostyrd bil med en stomme av Lego, som skulle styras med en Arduino.
 
 Då det endast var krav att stommen skulle vara i Lego, gjorde jag större del av bilen med 3D-printning. Detta gjorde att designmöjligheterna var betydligt större och jag kunde bland annat konstruera en fungerande växellåda. En helt egen kaross ritades och printades för att sedan monteras på chassit.
 
-![Gymnasiearbete bil](placeholder-gymnasie-bild)
+<img src="docs/assets/printadbil.gif" width="300">
