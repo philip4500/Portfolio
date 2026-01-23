@@ -1,4 +1,4 @@
-# Portfolio 1
+# Portfolio
 
 Jag är en civilingenjörsstudent inom maskinteknik på Linköpings universitet. Jag har ett stort teknikintresse och drivs av att förverkliga idéer med hjälp av CAD, 3D-printning och andra praktiska metoder. Nedan presenteras kort ett urval av mina egna projekt.
 
@@ -10,7 +10,7 @@ Januari 2025 påbörjades design av ett viggen inspirerat RC-flygplan vilket fl�
 ### Viggen-design
 Flygplanet designades från grunden i CAD utifrån en 50 mm EDF-fläkt. För att hålla vikten så låg som möjligt 3D-printades konstruktionen i 12 delar med LW-PLA.
 
-| Viggen-design | Kraschat flygplan |
+| Flygklar | Printade delar |
 | :--- | :--- |
 | ![Flygklar](docs/assets/IMG_4093.JPG) | ![Printade delar](docs/assets/viggenprint.JPG) |
 
