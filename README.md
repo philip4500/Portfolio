@@ -1,3 +1,14 @@
+<style>
+  @media screen and (min-width: 960px) {
+    .wrapper { width: 1100px !important; max-width: 90% !important; }
+    header { width: 200px !important; }
+    section { width: 800px !important; float: right !important; }
+  }
+</style>
+
+
+
+
 # Portfolio
 
 Jag är en civilingenjörsstudent inom maskinteknik på Linköpings universitet. Jag har ett stort teknikintresse och drivs av att förverkliga idéer med hjälp av CAD, 3D-printning och andra praktiska metoder. Nedan presenteras kort ett urval av mina egna projekt.
