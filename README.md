@@ -15,6 +15,13 @@ Jag är en civilingenjörsstudent inom maskinteknik på Linköpings universitet.
 
 ---
 
+### Kontaktuppgifter
+* **E-post:** [Philip.tangerstad@gmail.com](mailto:Philip.tangerstad@gmail.com) 
+* **Telefon:** 073-268 41 98 
+* **LinkedIn:** [Min LinkedIn-profil](https://www.linkedin.com/in/philip-t%C3%A4ngerstad/) 
+ 
+
+---
 ## RC-flygplan
 Januari 2025 påbörjades design av ett viggen inspirerat RC-flygplan vilket flög och havererade, detta inspirerade då Design 2 som byggdes under 2026.
 
