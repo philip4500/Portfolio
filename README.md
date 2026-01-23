@@ -12,7 +12,9 @@ Flygplanet designades från grunden i CAD utifrån en 50 mm EDF-fläkt. För att
 
 Konstruktionen hade endast två roder som styrdes av servon placerade i vingarna via pushrods. Detta gjorde både bygget och pålitligheten mer komplicerad. Vid testflygningen kraschade planet kort efter start.
 
-![Viggen-design flygplan](docs/assets/IMG_4093.JPG)
+| Viggen-design | Kraschat flygplan |
+| :--- | :--- |
+| ![Viggen](docs/assets/IMG_4093.JPG) | ![Krasch](docs/assets/viggenprint.JPG) |
 
 ---
 
