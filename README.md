@@ -12,11 +12,11 @@ Flygplanet designades från grunden i CAD utifrån en 50 mm EDF-fläkt. För att
 
 | Viggen-design | Kraschat flygplan |
 | :--- | :--- |
-| ![Viggen](docs/assets/IMG_4093.JPG) | ![Krasch](docs/assets/viggenprint.JPG) |
+| ![Flygklar](docs/assets/IMG_4093.JPG) | ![Printade delar](docs/assets/viggenprint.JPG) |
 
 Konstruktionen hade endast två roder som styrdes av servon placerade i vingarna via pushrods. Detta gjorde både bygget och pålitligheten mer komplicerad. Vid testflygningen kraschade planet kort efter start.
 
-<img src="docs/assets/IMG_4093.JPG" width="300">
+<img src="docs/assets/viggenkrasch.JPG" width="300">
 
 ---
 
@@ -25,7 +25,7 @@ Efter lärdomarna från Viggen-designen valdes till nästa bygge ett propellerfl
 
 Konstruktionen förstärktes med en kolfiberstav som löper längs med vingbredden. Planet är till största del printat i LW-PLA, men jag valde att använda PETG till rodren och de delar som behöver tåla mer värme och belastningar.
 
-![Design 2 flygplan](placeholder-design2-bild)
+![Design 2 flygplan](SD1.JPG)
 
 ---
 
