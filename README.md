@@ -69,6 +69,16 @@ För att ratten ska kunna kommunicera med datorn användes en Arduino Pro Micro 
 
 ---
 
+## Robot ben prototyp
+Jag har tagit fram en prototyp av ett robotben med tre axlar som tillåter foten att röra sig fritt inom en arbetsvolym på ca 200 x 130 x 60 mm.
+
+Styrningen görs i dagsläget av en Arduino, men i en färdig version planeras en Raspberry Pi för att med hjälp av kinematik beräkna de exakta vinklar servomotorerna behöver för att styra fotens position.
+
+<img src="docs/assets/robotdemo.gif" width="400">
+
+
+---
+
 ## Gymnasiearbete
 
 |  |  |
